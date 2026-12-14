@@ -1,0 +1,6 @@
+Category,Model,Test_Accuracy,Status
+Breakfast Box,Autoencoder,0.4109,Preliminary
+Juice Bottle,Autoencoder,0.35,Preliminary
+Pushpins,Autoencoder,0.7032,Preliminary
+Screw Bag,Autoencoder,0.3695,Preliminary
+Splicing Connectors,Autoencoder,0.3846,Preliminary
