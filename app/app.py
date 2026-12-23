@@ -5,7 +5,8 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 
-BASE = "/content/Assembly_Kit_Checker"
+import os
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 st.set_page_config(
     page_title="Assembly Kit Checker",
